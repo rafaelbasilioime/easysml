@@ -1,4 +1,4 @@
-# Easysml 2.1.6
+# Easysml 2.1.18
 
 **Diagramas SysML leves, direto no navegador.** Nada a instalar, nada a pagar, nada sai do seu computador.
 
@@ -8,6 +8,62 @@ fluxos) sem a curva de aprendizado das ferramentas pesadas.
 ## Números das versões (19/11/2026)
 
 A partir de hoje, novidade grande sobe o número do meio e conserto sobe o último. Por isso a numeração pulou: **2.0** = botão Linhas (era a 1.9.59) · 2.0.1 e 2.0.2 = Enter em tudo e caixas que crescem (1.9.60 e 1.9.61) · **2.1** = Sobre e licença (1.9.62) · 2.1.1 = este conserto.
+
+## O que mudou na 2.1.18
+
+- **Agradecimentos e "como foi feito" no Sobre (ⓘ) e aqui no manual.**
+
+## O que mudou na 2.1.17
+
+- **Os quadradinhos de ajuste não encolhem mais com o zoom.** As alças de redimensionar, a bolinha de girar, as pontas e as quebras das setas e a moldura do grupo ficam sempre do mesmo tamanho na tela, com o diagrama perto ou longe.
+- **Ctrl+A seleciona tudo sempre.** Antes ele não funcionava se você tinha acabado de mexer numa caixinha ou numa cor do painel. Agora só os campos em que se digita ficam com o Ctrl+A (para selecionar o texto deles). Clicar no desenho devolve o teclado ao diagrama.
+
+## O que mudou na 2.1.16
+
+- **O menu Texto, com vários elementos selecionados, agora vem separado por tipo de texto:** Títulos das caixas · Texto dentro das caixas · Caixas de texto · Rótulos das setas. Cada bloco tem tamanho, cor, negrito, itálico, sublinhado e riscado só para aquele tipo. Exemplo: selecione tudo e mude só a letra das setas. O bloco **Todos os textos juntos** faz o que o menu antigo fazia.
+
+## O que mudou na 2.1.15
+
+- **Aumentar ou diminuir TODAS as letras do diagrama de sequência de uma vez.** No painel do diagrama, logo abaixo de "Editar participantes e mensagens", os botões **A+ letras do diagrama** e **A− letras** mudam juntos o título, os participantes, as mensagens e as molduras (alt, opt, loop: o tipo, o nome e as condições). Atalho: Ctrl+Shift+> e Ctrl+Shift+<. Ctrl+Z desfaz.
+- **A seta não é mais comida pelo texto da mensagem.** Com letra grande, a perna das letras encostava na seta. Agora a folga entre o texto e a seta cresce junto com o tamanho da letra.
+
+## O que mudou na 2.1.14
+
+- **Tamanho de letra livre no ✎ Estilo do texto.** O tamanho virou um campo: digite qualquer valor (por exemplo 26,5 ou 36) e aperte Enter, ou escolha um da lista de sugestões. Vai de 6 a 200, de meio em meio. Se passar disso, o aviso amarelo diz para quanto foi ajustado.
+- **No Chrome, o tamanho e a cor voltam a valer só para o trecho selecionado.** Ao clicar num campo da barra, o editor perdia a seleção e aplicava no texto inteiro.
+
+## O que mudou na 2.1.13
+
+- **O boneco não anda mais enquanto você escreve o nome.** Com o nome embaixo, o nome cresce para os dois lados e o boneco fica parado no lugar.
+- Conferência geral: a 2.1.7 e a 2.1.13 fizeram as mesmas operações (inserir todas as variedades de todos os elementos, ligar, arrastar, redimensionar, desfazer, refazer, selecionar tudo, F5) e deram o mesmo resultado, sem erro, no Chrome e no Firefox.
+
+## O que mudou na 2.1.12
+
+- **Boneco de cabeça preenchida volta a sair preenchido.** Em projeto antigo com a opção geral de cabeça vazia, até o "Boneco: cabeça preenchida" saía vazio, no menu e no desenho. Agora a escolha de cada boneco vale mais que a opção geral (e a caixinha "Cabeça vazia" do painel liga e desliga de verdade).
+- **Menu que abre pela setinha ▾ fecha quando você clica fora**, inclusive clicando no desenho (antes ele ficava preso na tela).
+
+## O que mudou na 2.1.11
+
+- **Aviso amarelo na caixa de texto, sempre que ela não fica onde você soltou:** quando a palavra mais longa não cabe na largura puxada · quando você puxa a altura, por qualquer alça (a altura vem das linhas) · e quando você alarga além do texto e solta (a caixa abraça o texto e o aviso explica por quê, ficando na tela por mais tempo).
+
+## O que mudou na 2.1.10
+
+- **Puxar a caixa de texto não aumenta mais a letra.** Como no Word: enquanto você puxa, a caixa segue o mouse e o texto quebra ou junta as linhas lá dentro, ao vivo. Ao soltar, a caixa abraça o texto, e o lado oposto à alça fica parado. A letra fica do tamanho dela (o tamanho muda no botão de fonte).
+
+## O que mudou na 2.1.9
+
+- **Retângulo de seleção em cima de um texto pega também a conexão que ele cruza.** Se o retângulo pegou só textos (nenhuma caixa), o conector que passa por dentro dele entra na seleção junto. E um texto preso a um conector sempre leva o conector dele. Quando o retângulo pega caixas, a regra continua a mesma de antes.
+
+## O que mudou na 2.1.8
+
+- **Bolinha no meio do trecho do conector.** Num conector com pontos de quebra (os quadradinhos rosa), cada trecho entre duas quebras ganha uma bolinha rosa no meio. Arraste a bolinha e o trecho inteiro anda para frente ou para trás, com as duas quebras juntas, sem desmontar o caminho. Trecho em pé anda só para os lados e trecho deitado anda só para cima e para baixo. Com Shift (ou com a grade ligada), o trecho encaixa de 10 em 10 e gruda na linha da ponta para a seta ficar reta. Ctrl+Z desfaz.
+
+## O que mudou na 2.1.7
+
+- **Copiar formato de um conector leva tudo**: cor, espessura, tracejado, pontas **e o estilo do que está escrito nele** (tamanho, cor, negrito, itálico, sublinhado). Vale também de caixa para conector e de conector para caixa.
+- **✎ Estilo do texto mostra como o texto está agora**, como no Word: o tamanho atual aparece no seletor, a cor atual fica marcada, os botões B, I, U acendem quando estão ligados e a fonte do projeto aparece na barra. O texto aparece no editor no tamanho e na cor reais.
+- **Vários selecionados: o texto dos conectores entra em tudo.** Tamanho, cor, negrito, itálico e os novos **sublinhado** e **riscado** valem ao mesmo tempo para títulos, textos e o que está escrito nos conectores. Ctrl+B, Ctrl+I e aumentar/diminuir fonte da barra também passam a valer para conectores.
+- Por baixo: o estilo do texto inteiro agora mora num lugar só (na peça), e a marca dentro do texto fica só para um trecho. Projetos antigos são ajustados ao abrir, sem mudar a aparência.
 
 ## O que mudou na 2.1.6
 
@@ -144,6 +200,14 @@ menu Iniciar, abre em janela própria e **funciona sem internet**. Grátis, sem 
 ## Privacidade
 
 O Easysml é um arquivo HTML só, que roda inteiro no seu navegador. Não há servidor, conta nem rastreamento.
+
+## Agradecimentos
+
+Ao Prof. Antonio Eduardo Carrilho da Cunha, ao Cel. Torres e aos colegas do Grupo A de Tópicos de Engenharia de Sistemas do IME.
+
+## Como foi feito
+
+Programado com uma versão personalizada e modificada do [Claude Code](https://www.anthropic.com/claude-code) (Anthropic).
 
 ## Licença
 
