@@ -1,4 +1,4 @@
-# Easysml 2.1.18
+# Easysml 2.1.19
 
 **Diagramas SysML leves, direto no navegador.** Nada a instalar, nada a pagar, nada sai do seu computador.
 
@@ -8,6 +8,10 @@ fluxos) sem a curva de aprendizado das ferramentas pesadas.
 ## Números das versões (19/11/2026)
 
 A partir de hoje, novidade grande sobe o número do meio e conserto sobe o último. Por isso a numeração pulou: **2.0** = botão Linhas (era a 1.9.59) · 2.0.1 e 2.0.2 = Enter em tudo e caixas que crescem (1.9.60 e 1.9.61) · **2.1** = Sobre e licença (1.9.62) · 2.1.1 = este conserto.
+
+## O que mudou na 2.1.19
+
+- **Agradecimentos com os nomes completos** dos professores e dos colegas do Grupo A, no Sobre (ⓘ) e aqui no manual.
 
 ## O que mudou na 2.1.18
 
@@ -203,7 +207,7 @@ O Easysml é um arquivo HTML só, que roda inteiro no seu navegador. Não há se
 
 ## Agradecimentos
 
-Ao Prof. Antonio Eduardo Carrilho da Cunha, ao Cel. Torres e aos colegas do Grupo A de Tópicos de Engenharia de Sistemas do IME.
+Este é um agradecimento aos professores e colegas da disciplina Tópicos Especiais em Engenharia de Sistemas do Instituto Militar de Engenharia (IME), turma 2026.2, que incentivaram e deram sugestões para o desenvolvimento deste programa: Cel. Antônio Eduardo Carrilho da Cunha e Maj. Pablo Santos Torres, professores, e Carlos de Mello Rodrigues Coelho, Gabriel Granato Alves Rocha e Itair Silva Rodrigues, colegas do Grupo A.
 
 ## Como foi feito
 
