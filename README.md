@@ -1,4 +1,4 @@
-# Easysml 2.1.19
+# Easysml 2.1.20
 
 **Diagramas SysML leves, direto no navegador.** Nada a instalar, nada a pagar, nada sai do seu computador.
 
@@ -8,6 +8,11 @@ fluxos) sem a curva de aprendizado das ferramentas pesadas.
 ## Números das versões (19/11/2026)
 
 A partir de hoje, novidade grande sobe o número do meio e conserto sobe o último. Por isso a numeração pulou: **2.0** = botão Linhas (era a 1.9.59) · 2.0.1 e 2.0.2 = Enter em tudo e caixas que crescem (1.9.60 e 1.9.61) · **2.1** = Sobre e licença (1.9.62) · 2.1.1 = este conserto.
+
+## O que mudou na 2.1.20
+
+- **Texto centrado de verdade nas caixas.** No diagrama de sequência, o participante com estereótipo («block» e o nome em negrito) ficava com o texto caído e grudado no fundo da caixa quando o nome quebrava em duas linhas, e a caixa ficava alta demais. Agora o estereótipo e o nome são medidos juntos e ficam no meio, e a caixa tem só a altura de que precisa.
+- **A mesma regra no programa todo:** caixas comuns (com ou sem estereótipo) e os participantes sem estereótipo centram pelo meio da letra desenhada, medida na fonte do projeto (Segoe UI, Arial ou a que você escolher), e não por uma conta fixa. O texto desce de 1 a 3 px para o centro certo.
 
 ## O que mudou na 2.1.19
 

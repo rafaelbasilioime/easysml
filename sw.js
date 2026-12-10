@@ -1,5 +1,5 @@
 // Easysml: guarda o app no aparelho pra abrir sem internet (rede primeiro; sem rede, usa a cópia guardada).
-const CACHE = "easysml-v2.1.19";
+const CACHE = "easysml-v2.1.20";
 const ARQ = ["./", "./index.html", "./manifest.webmanifest", "./icone-192.png", "./icone-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQ))); self.skipWaiting(); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== CACHE).map(n => caches.delete(n))))); self.clients.claim(); });
